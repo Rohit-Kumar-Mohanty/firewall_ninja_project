@@ -56,12 +56,6 @@ All evidence files (PCAPs, eve.json, screenshots) are stored in the `/evidence` 
 
 ---
 
-## Demo
-A 30-second demo video is available here:  
-👉 []  
-
----
-
 ## Presentation
 The 5-slide presentation is available here:  
 👉 [https://docs.google.com/presentation/d/1BvlAxJ4xVDXXKLwKwRskCuE3pNAt3eKF/edit?usp=drive_link&ouid=108366832186498970170&rtpof=true&sd=true]  
